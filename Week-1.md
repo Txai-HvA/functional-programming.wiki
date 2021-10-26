@@ -1,0 +1,19 @@
+# Dag 1
+- Tweedelige intake form ingevuld voor instapniveau en om een oefen dataset te genereren
+- Github pagina aangemaakt
+- Dataset gedownload, bekeken en opgeschoond.
+- Begonnen met js, html
+
+Het bleek niet de bedoeling dat je de json ging aanpassen, maar ik kan dit wel als reverentie gebruiken van waar ik naar toe wil. 
+
+
+# Dag 2
+- Node geinitialized
+- Express, Nodemon & Camelcase geinstalleerd
+- package.json toegevoegd
+- Begonnen met filteren
+- Kledingkleuren sorteren op alfabetische volgorde
+- Elk antwoord beginnen met een hoofdletter
+
+Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukken heb je aan vandaag? (Meerdere antwoorden mogelijk natuurlijk...)" en kijken of mensen dezelfde oogkleur hebben als een kledingstuk dat zij dragen.
+
