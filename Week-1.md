@@ -4,7 +4,9 @@
 - Dataset gedownload, bekeken en opgeschoond.
 - Begonnen met js, html
 
-Het bleek niet de bedoeling dat je de json ging aanpassen, maar ik kan dit wel als reverentie gebruiken van waar ik naar toe wil. 
+Het bleek niet de bedoeling dat je de JSON ging aanpassen, maar ik kan dit wel als reverentie gebruiken van waar ik naar toe wil. 
+
+Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukken heb je aan vandaag? (Meerdere antwoorden mogelijk natuurlijk...)" en kijken of mensen dezelfde oogkleur hebben als een kledingstuk dat zij dragen.
 
 
 # Dag 2
@@ -15,5 +17,4 @@ Het bleek niet de bedoeling dat je de json ging aanpassen, maar ik kan dit wel a
 - Kledingkleuren sorteren op alfabetische volgorde
 - Elk antwoord beginnen met een hoofdletter
 
-Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukken heb je aan vandaag? (Meerdere antwoorden mogelijk natuurlijk...)" en kijken of mensen dezelfde oogkleur hebben als een kledingstuk dat zij dragen.
 
