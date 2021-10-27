@@ -1,1 +1,1 @@
-.
+De data komt van een Google form die door elke student van de Tech track is ingevuld.
