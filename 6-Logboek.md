@@ -23,7 +23,7 @@ Maylinn heeft mij laten zien hoe Object.defineProperty werkt, maar ik kwam er no
 
 ## Dag 3
 Ik zat vast met Object.defineProperty, maar nadat ik een [Tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) had gekeken begreep ik het beter.
-Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledingKleuren() en vergelijkKleuren() aangemaakt.
+Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledingKleuren() en vergelijkKleuren() aangemaakt. Ik heb geprobeerd data in HTML te weergeven, maar ik heb daar nog geen oplossing voor gevonden.
 
 ![Before](https://i.gyazo.com/56537fcd45039873641cdd39acb68c29.png)
 ![After](https://i.gyazo.com/124536294b1eb8f8c27a1878230040f8.png)
