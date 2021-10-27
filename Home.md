@@ -1,1 +1,1 @@
-Welcome to the functional-programming wiki!
+Deze wiki bevat informatie over het concept van mijn programmaatje, de research die ik heb gedaan, informatie over hoe ik data heb opgeschoond en verzameld en tenslotte een dagelijkse logboek.
