@@ -19,6 +19,8 @@ Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukk
 - Kledingkleuren sorteren op alfabetische volgorde
 - Elk antwoord beginnen met een hoofdletter
 
+Maylinn heeft mij laten zien hoe Object.defineProperty werkt, maar ik kwam er nog niet uit.
+
 ## Dag 3
 Ik zat vast met Object.defineProperty, maar nadat ik een [Tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) had gekeken begreep ik het beter.
 Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledingKleuren() en vergelijkKleuren() aangemaakt.
