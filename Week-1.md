@@ -20,3 +20,6 @@ Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukk
 # Dag 3
 Ik zat vast met Object.defineProperty, maar nadat ik een [Tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) had gekeken begreep ik het beter.
 Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledingKleuren() en vergelijkKleuren() aangemaakt.
+
+![Before](https://i.gyazo.com/56537fcd45039873641cdd39acb68c29.png)
+![After](https://i.gyazo.com/124536294b1eb8f8c27a1878230040f8.png)
