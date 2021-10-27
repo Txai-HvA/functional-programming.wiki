@@ -1,0 +1,1 @@
+De data wordt opgeschoond door middel van functies. Ik had al handmatig de dataset opgeschoond. Hierbij heb ik aangepast dat elk woord met een hoofdletter begint en dat elk woord op dezelfde manier geschreven is. Verder worden lijstjes gesorteerd op alfabetische volgorde.
