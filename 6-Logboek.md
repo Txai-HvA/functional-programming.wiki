@@ -27,3 +27,20 @@ Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledi
 
 ![Before](https://i.gyazo.com/56537fcd45039873641cdd39acb68c29.png)
 ![After](https://i.gyazo.com/124536294b1eb8f8c27a1878230040f8.png)
+
+## Dag 4
+for loop in de sortList() functie vervangen met map functie, omdat het niet goed werkte met camelcase.
+
+![Before](https://i.gyazo.com/b695610dde9165a69d1f40ec97f8623e.png)
+![After](https://i.gyazo.com/f844b558e198f0c07aa3351e77d3f588.png)
+
+De functies berekenOvereenkomsten() en vervangLegeVelden() toegevoegd. wijzigOogkleur() functie onderdelen opgesplits in de verwijderDonkerLicht() en noteerOpDezelfdeManier() functies. verwijderDonkerLicht() veranderd nu niet alleen "donkerbruin" naar "bruin".
+
+![Before](https://i.gyazo.com/d17dc3e24aa4bf54e53b7db28ee327a9.png)
+![After](https://i.gyazo.com/c5faed719ebe710d62701addcbb31569.png)
+
+![Before](https://i.gyazo.com/7e68af8be8c4d4b19871e54fa408e17f.png)
+![After](https://i.gyazo.com/2f24db5715803d1c0263d7a46bb7e709.png)
+
+
+
