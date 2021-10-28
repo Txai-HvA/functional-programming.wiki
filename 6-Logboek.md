@@ -34,7 +34,7 @@ for loop in de sortList() functie vervangen met map functie, omdat het niet goed
 ![Before](https://i.gyazo.com/b695610dde9165a69d1f40ec97f8623e.png)
 ![After](https://i.gyazo.com/f844b558e198f0c07aa3351e77d3f588.png)
 
-De functies berekenOvereenkomsten() en vervangLegeVelden() toegevoegd. wijzigOogkleur() functie onderdelen opgesplits in de verwijderDonkerLicht() en noteerOpDezelfdeManier() functies. verwijderDonkerLicht() veranderd nu niet alleen "donkerbruin" naar "bruin".
+De functies berekenOvereenkomsten(), vervangLegeVelden() en vervangRareChars() toegevoegd. wijzigOogkleur() functie onderdelen opgesplits in de verwijderDonkerLicht() en noteerOpDezelfdeManier() functies. verwijderDonkerLicht() veranderd nu niet alleen "donkerbruin" naar "bruin".
 
 ![Before](https://i.gyazo.com/d17dc3e24aa4bf54e53b7db28ee327a9.png)
 ![After](https://i.gyazo.com/c5faed719ebe710d62701addcbb31569.png)
