@@ -42,5 +42,5 @@ De functies berekenOvereenkomsten(), vervangLegeVelden() en vervangRareChars() t
 ![Before](https://i.gyazo.com/7e68af8be8c4d4b19871e54fa408e17f.png)
 ![After](https://i.gyazo.com/2f24db5715803d1c0263d7a46bb7e709.png)
 
-
+npm unzalgo geïnstalleerd. 
 
