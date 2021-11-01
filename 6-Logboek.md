@@ -52,7 +52,10 @@ Oogkleuren die onmogelijk zijn worden er nu uitgefilterd. Het probleem wat ik te
 
 Ik heb gekeken naar de API's die werden aangeraden. Ik ga gebruik maken van de [Last.fm API](https://www.last.fm/api#getting-started). Aangezien ik gebruik maak van node, heb ik een [package gevonden bij npm](https://www.npmjs.com/package/last.fm.api). Hierbij haal ik algemene informatie op over een gebruiker en zijn/haar meest beluisterde liedjes en artiesten van de afgelopen 12 maanden. Verder haal ik ook op wat de top artiesten en liedjes zijn van een bepaald genre. 
 
-Het probleem die ik vorige week had heb ik nog niet opgelost, maar doordat ik Christiaan en Maylinn heb laten kijken naar mijn code, heb ik wel richting gekregen. Elke keer als ik de pagina refresh komen er precies 34 kledingstukken bij. Dat is toevallig ook het aantal gebruikers wat in de dataset zit.
+Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week had. Het probleem was dat het aantal totaal kleren steeg nadat ik de pagina refreshte. Het viel hun op dat dat precies steeg met 34, het totaal aantal gebruikers in de de dataset. Na wat proberen heb ik dit gebruikt als oplossing.
+
+![Voor](https://i.gyazo.com/4a48e5d4af49bc3cd0c28d6520b854f0.png)
+![Na](https://i.gyazo.com/f542fae3fca9c53ae856ce6d5b15daed.png)
 
 ## Dag 2
 
