@@ -42,3 +42,9 @@ De functies berekenOvereenkomsten(), vervangLegeVelden() en vervangRareChars() t
 ![Before](https://i.gyazo.com/7e68af8be8c4d4b19871e54fa408e17f.png)
 ![After](https://i.gyazo.com/2f24db5715803d1c0263d7a46bb7e709.png)
 
+## Dag 5
+
+Oogkleuren die onmogelijk zijn worden er nu uitgefilterd. Het probleem wat ik tegen kwam was dat elke keer als ik de pagina refreshte, dan werden het totaal aantal kleren verhoogt en het aantal oogkleuren.
+
+
+
