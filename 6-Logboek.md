@@ -57,6 +57,8 @@ Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week h
 ![Voor](https://i.gyazo.com/4a48e5d4af49bc3cd0c28d6520b854f0.png)
 ![Na](https://i.gyazo.com/f542fae3fca9c53ae856ce6d5b15daed.png)
 
+verhoogOogKleurAantal() en toonAantalOgenPerKleur() functies toegevoegd.
+
 ## Dag 2
 
 ## Dag 3
