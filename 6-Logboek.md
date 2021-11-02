@@ -61,6 +61,14 @@ verhoogOogKleurAantal() en toonAantalOgenPerKleur() functies toegevoegd.
 
 ## Dag 2
 
+vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en vergelijkKleuren(). verwijderDonkerLicht() vervangen met verwijderWoorden().
+
+![Voor](https://i.gyazo.com/00420903a7e69d2b0ba43490cea2bb88.png)
+![Na](https://i.gyazo.com/ca3ff3f7d26e2e9cdaa5cb94904265b4.png)
+
+Optellen aantal kleuren verplaats van sortList() naar wijzigKledingKleuren(). LastFM functies opgesplitst en correctSongNotation aangemaakt.
+Verder ben ik met promises aan de gang gegaan met de LastFM API.
+
 ## Dag 3
 
 ## Dag 4
