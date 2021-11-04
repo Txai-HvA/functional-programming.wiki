@@ -26,3 +26,28 @@ function changeKey(index, newValue) {
 ## Tutorial
 
 Ik had een [tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) gekeken hoe je dit implementeert.
+
+# .map()
+
+De .map() methode maakt een nieuwe array die wordt gevuld met de resultaten van het aanroepen van een opgegeven functie voor elk element in de aanroepende array. 
+
+Ik heb deze foreach loop verangen met de .map() methode.
+
+![Before](https://i.gyazo.com/b695610dde9165a69d1f40ec97f8623e.png)
+
+```javascript
+//Sorteert een string op alfabetische volgorde en zet het om naar een array
+function sortList(string) {
+  //Kijkt of het gegeven antwoord komma's bevat en dus een array is
+  if(string.indexOf(',') >= -1) {
+    //Split antwoorden op komma
+    sortedList = string.split(", ");
+    //Zorgt ervoor dat elk woord begint met een hoofdletter
+    sortedList = sortedList.map(item => camelCase(item, {pascalCase: true}));
+    //Sorteert op alfabetische volgorde
+    sortedList.sort();
+
+    return sortedList;
+  }
+}
+```
