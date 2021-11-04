@@ -1,3 +1,5 @@
+# Eerste dataset
+
 De data wordt opgeschoond door middel van functies. Ik had al handmatig de dataset opgeschoond. Hierbij heb ik aangepast dat elk woord met een hoofdletter begint, door middel van de package camelcase.
 
 ![changeKey()](https://i.gyazo.com/b24503021371cc8769ec937c30fc1864.png)
@@ -26,4 +28,4 @@ Lijstjes worden gesorteerd op alfabetische volgorde.
 
 ![sortList()](https://i.gyazo.com/95c5371e2259593c7c3f8acde73539f8.png)
 
-
+# LastFM
