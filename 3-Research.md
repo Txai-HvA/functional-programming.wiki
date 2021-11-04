@@ -9,4 +9,16 @@ Doordat de methoden Promise.prototype.then() en Promise.prototype.catch() promis
 
 Ik had een [tutorial](https://www.youtube.com/watch?v=DHvZLI7Db8E) gekeken hoe je promises implementeert.
 
+# Object.defineProperty()
 
+De static method Object.defineProperty() definieert een nieuwe property direct op een object, of wijzigt een bestaande property op een object en retourneert het object. 
+
+Hoe ik het toegepast heb:
+
+```javascript
+// Veranderd de waarde van het gegeven antwoord op een vraag
+function changeKey(index, newValue) {
+  new_key[Object.keys(new_key)[index]] = newValue;
+  Object.defineProperty(dataset[i], new_key, {});
+}
+```
