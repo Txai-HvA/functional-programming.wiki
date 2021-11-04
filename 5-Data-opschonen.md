@@ -29,3 +29,7 @@ Lijstjes worden gesorteerd op alfabetische volgorde.
 ![sortList()](https://i.gyazo.com/95c5371e2259593c7c3f8acde73539f8.png)
 
 # LastFM
+
+In de functies getUserTopTracks() en getTopTracksFromGenre wordt correctSongNotation() gecalled. Deze functie zorgt ervoor dat woorden als "feat"/"ft"/"with"/etc worden verwijderd. Verder zorgt het er voor dat als een artiesten naam bij de naam van het liedje staat, dat die naast de eerste artiest wordt neergezet.
+
+![correctSongNotation()](https://i.gyazo.com/1eade26720e9da388afed2784f9ee36d.png)
