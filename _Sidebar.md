@@ -1,4 +1,4 @@
-- [1 Home](https://github.com/Txai-HvA/functional-programming/wiki/1-Home)
+- [1 Home](https://github.com/Txai-HvA/functional-programming/wiki/Home)
 - [2 De opdracht en Concept](https://github.com/Txai-HvA/functional-programming/wiki/2-De-opdracht-en-Concept)
 - [3 Research](https://github.com/Txai-HvA/functional-programming/wiki/3-Research)
 - [4 Datasets & Functies](https://github.com/Txai-HvA/functional-programming/wiki/4-Datasets-&-Functies)
