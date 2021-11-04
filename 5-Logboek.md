@@ -29,7 +29,7 @@ Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledi
 ![After](https://i.gyazo.com/124536294b1eb8f8c27a1878230040f8.png)
 
 ## Dag 4 (28 oktober)
-for loop in de sortList() functie vervangen met map functie, omdat het niet goed werkte met camelcase.
+for loop in de sortList() functie vervangen met .map() functie, omdat het niet goed werkte met camelcase.
 
 ![Before](https://i.gyazo.com/b695610dde9165a69d1f40ec97f8623e.png)
 ![After](https://i.gyazo.com/f844b558e198f0c07aa3351e77d3f588.png)
