@@ -1,6 +1,6 @@
-# Week 1
+# Week 1 (25 oktober t/m 29 oktober)
 
-## Dag 1
+## Dag 1 (25 oktober)
 - Tweedelige intake form ingevuld voor instapniveau en om een oefen dataset te genereren
 - Github pagina aangemaakt
 - Dataset gedownload, bekeken en opgeschoond.
@@ -11,7 +11,7 @@ Het bleek niet de bedoeling dat je de JSON file ging aanpassen, maar ik kan dit 
 Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukken heb je aan vandaag? (Meerdere antwoorden mogelijk natuurlijk...)" en kijken of mensen dezelfde oogkleur hebben als een kledingstuk dat zij dragen.
 
 
-## Dag 2
+## Dag 2 (26 oktober)
 - Node geinitialized
 - Express, Nodemon & Camelcase geïnstalleerd
 - package.json toegevoegd
@@ -21,14 +21,14 @@ Ik ga iets doen met de vragen "Wat is je oogkleur?" en "Welke kleur kledingstukk
 
 Maylinn heeft mij laten zien hoe Object.defineProperty werkt, maar ik kwam er nog niet uit.
 
-## Dag 3
+## Dag 3 (27 oktober)
 Ik zat vast met Object.defineProperty, maar nadat ik een [Tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) had gekeken begreep ik het beter.
 Verder heb ik de functies changeKey(), sortList(), wijzigOogkleur(), wijzigKledingKleuren() en vergelijkKleuren() aangemaakt. Ik heb geprobeerd data in HTML te weergeven, maar ik heb daar nog geen oplossing voor gevonden.
 
 ![Before](https://i.gyazo.com/56537fcd45039873641cdd39acb68c29.png)
 ![After](https://i.gyazo.com/124536294b1eb8f8c27a1878230040f8.png)
 
-## Dag 4
+## Dag 4 (28 oktober)
 for loop in de sortList() functie vervangen met map functie, omdat het niet goed werkte met camelcase.
 
 ![Before](https://i.gyazo.com/b695610dde9165a69d1f40ec97f8623e.png)
@@ -42,13 +42,13 @@ De functies berekenOvereenkomsten(), vervangLegeVelden() en vervangRareChars() t
 ![Before](https://i.gyazo.com/7e68af8be8c4d4b19871e54fa408e17f.png)
 ![After](https://i.gyazo.com/2f24db5715803d1c0263d7a46bb7e709.png)
 
-## Dag 5
+## Dag 5 (29 oktober)
 
 Oogkleuren die onmogelijk zijn worden er nu uitgefilterd. Het probleem wat ik tegen kwam was dat elke keer als ik de pagina refreshte, dan werden het totaal aantal kleren verhoogt en het aantal oogkleuren.
 
-# Week 2
+# Week 2 (1 november t/m 5 november)
 
-## Dag 1
+## Dag 1 (1 november)
 
 Ik heb gekeken naar de API's die werden aangeraden. Ik ga gebruik maken van de [Last.fm API](https://www.last.fm/api#getting-started). Aangezien ik gebruik maak van node, heb ik een [package gevonden bij npm](https://www.npmjs.com/package/last.fm.api). Hierbij haal ik algemene informatie op over een gebruiker en zijn/haar meest beluisterde liedjes en artiesten van de afgelopen 12 maanden. Verder haal ik ook op wat de top artiesten en liedjes zijn van een bepaald genre. 
 
@@ -59,7 +59,7 @@ Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week h
 
 verhoogOogKleurAantal() en toonAantalOgenPerKleur() functies toegevoegd.
 
-## Dag 2
+## Dag 2 (2 november)
 
 vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en vergelijkKleuren(). verwijderDonkerLicht() vervangen met verwijderWoorden().
 
@@ -69,11 +69,11 @@ vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en verge
 Optellen aantal kleuren verplaats van sortList() naar wijzigKledingKleuren(). LastFM functies opgesplitst en correctSongNotation aangemaakt.
 Verder ben ik met promises aan de gang gegaan met de LastFM API.
 
-## Dag 3
+## Dag 3 (3 november)
 
-## Dag 4
+## Dag 4 (4 november)
 
-## Dag 5
+## Dag 5 (5 november)
 
 
 
