@@ -71,7 +71,71 @@ Verder ben ik met promises aan de gang gegaan met de LastFM API.
 
 ## Dag 3 (3 november)
 
+Ik heb aan de wiki gewerkt. Met Christiaan ben ik gaan kijken naar compareArtists() en waarom de lijst leeg blijft, ook al wordt die gevuld. Het blijkt dat buiten de then er niks gebeurt. Ik heb vervolgens compareArtists() veranderd naar compareLists(), zodat ik deze kan gebruiken om artiesten EN nummers te vergelijken en niet opnieuw dezelfde functie moet schrijven. compareLists() wordt opgeroepen aan het einde van getUserTopArtists(), getTopArtistsFromGenre(), getUserTopTracks() en getTopTracksFromGenre().
+
+```javascript
+let listsToBeCompared = []; 
+//Vergelijkt 2 lijsten
+function compareLists(arrOfLists) {
+
+  //Voegt een lijst toe om die later te vergelijken met een andere lijst
+  listsToBeCompared.push(arrOfLists)
+
+  //Als er 2 lijsten zijn om te vergelijken...
+  if(listsToBeCompared.length == 2) {
+
+    let list1 = listsToBeCompared[0];
+    let list2 = listsToBeCompared[1];
+    let sameArtists = [];
+    let sameSongs = [];
+    
+    list1.forEach(item1 => {
+      list2.forEach(item2 => {
+        //Als item1 en item2 een liedje is...
+        if ('songName' in item1 && 'songName' in item2 ) {
+           //Als beide nummers dezelfde naam hebben, voeg toe aan sameSongs
+          if(item1.songName == item2.songName) {
+            sameSongs.push(item1.songName)
+          }
+        } else {
+          //Als beide artiesten dezelfde naam hebben, voeg toe aan sameSongs
+          if(item1.artistName == item2.artistName) {
+            sameArtists.push(item1.artistName)
+          }
+        }
+      });
+    });
+
+    //Leegt listsToBeCompared, zodat die bij de volgende vergelijking gebruikt kan worden
+    listsToBeCompared.length = 0;
+
+    console.log(`\n--- Artiesten die zowel in jouw top ${limit} staat, als in de ${genre} top ${limit} ---------------------------------------------------------`);
+    if(sameArtists.length > 0) {
+      console.log(sameArtists);
+    } else {
+      console.log("Geen overeenkomsten gevonden.");
+    }
+
+    console.log(`\n--- Nummers die zowel in jouw top ${limit} staat, als in de ${genre} top ${limit} ---------------------------------------------------------`);
+    if(sameSongs.length > 0) {
+      console.log(sameSongs);
+    } else {
+      console.log("Geen overeenkomsten gevonden.");
+    }
+  }
+}
+```
+
 ## Dag 4 (4 november)
+
+Ik heb Christiaans project [gepeerreviewed](https://github.com/christiaanbraun/functional-programming/issues/16). Ik ben [gepeerreviewed](https://github.com/Txai-HvA/functional-programming/wiki/8-Peer-Review) door Maylinn. Met de feedback heb ik:
+- dotenv package geïnstalleerd en geïmplementeerd, om de API Key & Secret apart te zetten
+- Datums bij logboek dagen toegevoegd
+- Functies en variabelen van Nederlands naar Engels veranderd.
+- Comments gechecked voor spellingsfouten.
+- Aantal code screenshots omgezet naar markdown
+- Wiki aangevuld
+
 
 ## Dag 5 (5 november)
 
