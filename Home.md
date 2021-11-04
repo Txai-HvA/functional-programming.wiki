@@ -1,1 +1,1 @@
-Welcome to the functional-programming wiki!
+Deze wiki bevat informatie over het concept en de research die ik heb gedaan. Ook ga ik het hebben over de functies die ik heb geschreven om data op te schonen (en overige functies) en beschrijf ik hoe ik data heb verzameld. Tenslotte is er ook een dagelijkse logboek, peer review en de bronnenlijst.
