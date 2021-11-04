@@ -131,8 +131,8 @@ function compareLists(arrOfLists) {
 Ik heb Christiaans project [gepeerreviewed](https://github.com/christiaanbraun/functional-programming/issues/16). Ik ben [gepeerreviewed](https://github.com/Txai-HvA/functional-programming/wiki/8-Peer-Review) door Maylinn. Met de feedback heb ik:
 - dotenv package geïnstalleerd en geïmplementeerd, om de API Key & Secret apart te zetten
 - Datums bij logboek dagen toegevoegd
-- Functies en variabelen van Nederlands naar Engels veranderd.
-- Comments gechecked voor spellingsfouten.
+- Functies en variabelen van Nederlands naar Engels veranderd
+- Comments gechecked voor spellingsfouten
 - Aantal code screenshots omgezet naar markdown
 - Wiki aangevuld
 
