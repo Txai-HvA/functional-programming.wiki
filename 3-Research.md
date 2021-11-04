@@ -22,3 +22,7 @@ function changeKey(index, newValue) {
   Object.defineProperty(dataset[i], new_key, {});
 }
 ```
+
+## Tutorial
+
+Ik had een [tutorial](https://www.youtube.com/watch?v=1bdLPRzRACM) gekeken hoe je dit implementeert.
