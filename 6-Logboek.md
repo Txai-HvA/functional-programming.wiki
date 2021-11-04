@@ -134,6 +134,7 @@ Ik heb Christiaans project [gepeerreviewed](https://github.com/christiaanbraun/f
 - Functies en variabelen van Nederlands naar Engels veranderd
 - Comments gechecked voor spellingsfouten
 - Aantal code screenshots omgezet naar markdown
+- Bronnenlijst toegevoegd
 - Wiki aangevuld
 
 
