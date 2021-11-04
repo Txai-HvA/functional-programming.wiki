@@ -17,3 +17,5 @@ Doordat de methoden Promise.prototype.then() en Promise.prototype.catch() promis
 ## Tutorial
 
 Ik had een [tutorial](https://www.youtube.com/watch?v=DHvZLI7Db8E) gekeken hoe je promises implementeert.
+
+
