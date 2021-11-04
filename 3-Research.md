@@ -11,7 +11,7 @@ Ik had een [tutorial](https://www.youtube.com/watch?v=DHvZLI7Db8E) gekeken hoe j
 
 # Object.defineProperty()
 
-De static method Object.defineProperty() definieert een nieuwe property direct op een object, of wijzigt een bestaande property op een object en retourneert het object. 
+De static method Object.defineProperty() definieert een nieuwe property direct op een object, of wijzigt een bestaande property op een object en retourneert het object (MDN, 2021).  
 
 Hoe ik het toegepast heb:
 
