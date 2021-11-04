@@ -48,7 +48,7 @@ Oogkleuren die onmogelijk zijn worden er nu uitgefilterd. Het probleem wat ik te
 
 # Week 2 (1 november t/m 5 november)
 
-## Dag 1 (1 november)
+## Dag 6 (1 november)
 
 Ik heb gekeken naar de API's die werden aangeraden. Ik ga gebruik maken van de [Last.fm API](https://www.last.fm/api#getting-started). Aangezien ik gebruik maak van node, heb ik een [package gevonden bij npm](https://www.npmjs.com/package/last.fm.api). Hierbij haal ik algemene informatie op over een gebruiker en zijn/haar meest beluisterde liedjes en artiesten van de afgelopen 12 maanden. Verder haal ik ook op wat de top artiesten en liedjes zijn van een bepaald genre. 
 
@@ -59,7 +59,7 @@ Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week h
 
 verhoogOogKleurAantal() en toonAantalOgenPerKleur() functies toegevoegd.
 
-## Dag 2 (2 november)
+## Dag 7 (2 november)
 
 vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en vergelijkKleuren(). verwijderDonkerLicht() vervangen met verwijderWoorden().
 
@@ -69,7 +69,7 @@ vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en verge
 Optellen aantal kleuren verplaats van sortList() naar wijzigKledingKleuren(). LastFM functies opgesplitst en correctSongNotation aangemaakt.
 Verder ben ik met promises aan de gang gegaan met de LastFM API.
 
-## Dag 3 (3 november)
+## Dag 8 (3 november)
 
 Ik heb aan de wiki gewerkt. Met Christiaan ben ik gaan kijken naar compareArtists() en waarom de lijst leeg blijft, ook al wordt die gevuld. Het blijkt dat buiten de then er niks gebeurt. Ik heb vervolgens compareArtists() veranderd naar compareLists(), zodat ik deze kan gebruiken om artiesten EN nummers te vergelijken en niet opnieuw dezelfde functie moet schrijven. compareLists() wordt opgeroepen aan het einde van getUserTopArtists(), getTopArtistsFromGenre(), getUserTopTracks() en getTopTracksFromGenre().
 
@@ -126,7 +126,7 @@ function compareLists(arrOfLists) {
 }
 ```
 
-## Dag 4 (4 november)
+## Dag 9 (4 november)
 
 Ik heb Christiaans project [gepeerreviewed](https://github.com/christiaanbraun/functional-programming/issues/16). Ik ben [gepeerreviewed](https://github.com/Txai-HvA/functional-programming/wiki/8-Peer-Review) door Maylinn. Met de feedback heb ik:
 - dotenv package geïnstalleerd en geïmplementeerd, om de API Key & Secret apart te zetten
@@ -138,7 +138,7 @@ Ik heb Christiaans project [gepeerreviewed](https://github.com/christiaanbraun/f
 - Wiki aangevuld
 
 
-## Dag 5 (5 november)
+## Dag 10 (5 november)
 
 
 
