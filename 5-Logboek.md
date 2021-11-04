@@ -1,7 +1,7 @@
 # Week 1 (25 oktober t/m 29 oktober)
 
 ## Dag 1 (25 oktober)
-- Tweedelige intake form ingevuld voor instapniveau en om een oefen dataset te genereren
+- Tweedelige intake form ingevuld voor instapniveau en om een oefendataset te genereren
 - Github pagina aangemaakt
 - Dataset gedownload, bekeken en opgeschoond.
 - Begonnen met js, html
@@ -52,7 +52,7 @@ Oogkleuren die onmogelijk zijn worden er nu uitgefilterd. Het probleem wat ik te
 
 Ik heb gekeken naar de API's die werden aangeraden. Ik ga gebruik maken van de [Last.fm API](https://www.last.fm/api#getting-started). Aangezien ik gebruik maak van node, heb ik een [package gevonden bij npm](https://www.npmjs.com/package/last.fm.api). Hierbij haal ik algemene informatie op over een gebruiker en zijn/haar meest beluisterde liedjes en artiesten van de afgelopen 12 maanden. Verder haal ik ook op wat de top artiesten en liedjes zijn van een bepaald genre. 
 
-Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week had. Het probleem was dat het aantal totaal kleren steeg nadat ik de pagina refreshte. Het viel hun op dat dat precies steeg met 34, het totaal aantal gebruikers in de de dataset. Na wat proberen heb ik dit gebruikt als oplossing.
+Ik heb Christiaan en Maylinn laten kijken naar het probleem wat ik vorige week had. Het probleem was dat het aantal totaal kleren steeg nadat ik de pagina refreshte. Het viel hun op dat dat precies steeg met 34, het totaal aantal gebruikers in de dataset. Na wat proberen heb ik dit gebruikt als oplossing.
 
 ![Voor](https://i.gyazo.com/4a48e5d4af49bc3cd0c28d6520b854f0.png)
 ![Na](https://i.gyazo.com/f542fae3fca9c53ae856ce6d5b15daed.png)
@@ -66,12 +66,11 @@ vergelijkKleuren() functie opgesplits in telAantalKleurOvereenkomsten() en verge
 ![Voor](https://i.gyazo.com/00420903a7e69d2b0ba43490cea2bb88.png)
 ![Na](https://i.gyazo.com/ca3ff3f7d26e2e9cdaa5cb94904265b4.png)
 
-Optellen aantal kleuren verplaats van sortList() naar wijzigKledingKleuren(). LastFM functies opgesplitst en correctSongNotation aangemaakt.
-Verder ben ik met promises aan de gang gegaan met de LastFM API.
+Het optellen van het aantal kleuren verplaats van sortList() naar wijzigKledingKleuren(). LastFM functies opgesplitst en correctSongNotation() aangemaakt. Verder ben ik met promises aan de gang gegaan met de LastFM API.
 
 ## Dag 8 (3 november)
 
-Ik heb aan de wiki gewerkt. Met Christiaan ben ik gaan kijken naar compareArtists() en waarom de lijst leeg blijft, ook al wordt die gevuld. Het blijkt dat buiten de then er niks gebeurt. Ik heb vervolgens compareArtists() veranderd naar compareLists(), zodat ik deze kan gebruiken om artiesten EN nummers te vergelijken en niet opnieuw dezelfde functie moet schrijven. compareLists() wordt opgeroepen aan het einde van getUserTopArtists(), getTopArtistsFromGenre(), getUserTopTracks() en getTopTracksFromGenre().
+Ik heb aan de wiki gewerkt. Met Christiaan ben ik gaan kijken naar compareArtists() en waarom de lijst leeg blijft, ook al wordt die gevuld. Ik heb vervolgens compareArtists() veranderd naar compareLists(), zodat ik deze kan gebruiken om artiesten EN nummers te vergelijken en niet opnieuw dezelfde functie moet schrijven. compareLists() wordt opgeroepen aan het einde van getUserTopArtists(), getTopArtistsFromGenre(), getUserTopTracks() en getTopTracksFromGenre().
 
 ```javascript
 let listsToBeCompared = []; 
