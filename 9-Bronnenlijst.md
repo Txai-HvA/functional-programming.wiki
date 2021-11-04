@@ -6,4 +6,6 @@ Osio Labs. (2019, 2 december). Read/Write JSON Files with Node.js - Osio Labs. M
 
 R. (z.d.). Javascript: Check if string contains special characters – thispointer.com. Thispointer.Com. Geraadpleegd op 1 november 2021, van https://thispointer.com/javascript-check-if-string-contains-special-characters/
 
-Object.defineProperty() - JavaScript | MDN. (2021, 19 september). MDN. Geraadpleegd op 4 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty
+Object.defineProperty() - JavaScript | MDN. (2021, 19 september). MDN. Geraadpleegd op 1 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty
+
+Array.prototype.map() - JavaScript | MDN. (2021, 1 november). MDN. Geraadpleegd op 1 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map?retiredLocale=nl
