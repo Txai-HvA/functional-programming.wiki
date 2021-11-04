@@ -1,9 +1,3 @@
-Tutorial over Object.defineProperty
-Bron: https://www.youtube.com/watch?v=1bdLPRzRACM
-
-
-
-
 # Promises
 
 Een Promise vertegenwoordigt de status van een asynchrone operation. Eerst is de status pending (niet afgerond en niet afgewezen). Tenslotte wordt de status fulfilled (succesvol) of rejected (mislukt). Wanneer een van deze opties plaatsvindt, worden de bijbehorende handlers in de wachtrij geplaatst door de toenmalige methode van een promise aangeroepen. Als de promise al fulfilled of rejected is wanneer een corresponderende handler is toegevoegd, wordt de handler geroepen, dus er is geen raceconditie tussen het voltooien van een asynchrone bewerking en het toevoegen van de handlers (MDN, 2021). 
