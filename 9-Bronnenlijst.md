@@ -1,1 +1,1 @@
-.
+MDN. (2021, 17 oktober). Promise - JavaScript | MDN. Geraadpleegd op 4 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
